@@ -31,7 +31,7 @@ I build the part of software that moves money, and make it stay correct when ret
 - **Timeout = `UNKNOWN`, not failed.** The budget stays frozen and nothing is re-sent until the payment is reconciled by `request_id` against the chain or provider.
 - **Prove from facts.** A payment is final only after it is matched on chain and a receipt is written.
 
-**Testnet proofs** (each row links to the explorer): Arbitrum Sepolia (settlement verified, hook contracts source-verified) · Monad testnet (CONFIRMED) · Stellar Soroban policy contract (CONFIRMED) · plus Metal testnet, Airwallex sandbox and a Base Sepolia check re-run by CI on every push. Testnet only, not mainnet.
+**Testnet proofs** (each row links to the explorer): Arbitrum Sepolia (finality confirmed, hook contracts source-verified) · Monad testnet (CONFIRMED) · Stellar Soroban policy contract (CONFIRMED) · plus Metal testnet, Airwallex sandbox and a Base Sepolia check re-run by CI on every push. Testnet only, not mainnet.
 
 [**Site**](https://railguard-site.vercel.app) · [**Live demo**](https://railguard-site.vercel.app/demo) · [**Proofs**](https://railguard-site.vercel.app/proof) · [**Architecture**](https://github.com/prasanthkuna/railguard-gateway/blob/main/docs/ARCHITECTURE.md) · [**State machine**](https://github.com/prasanthkuna/railguard-gateway/blob/main/docs/STATE_MACHINE.md) · [**2-min video**](https://youtu.be/L-Gss08bzR0)
 
@@ -45,7 +45,7 @@ I build the part of software that moves money, and make it stay correct when ret
 |---|---|
 | [**agent-payment-failure-lab**](https://github.com/prasanthkuna/agent-payment-failure-lab) | Executable failure profiles (APF-001..006): duplicate authorization, budget races, crash recovery, stale approval |
 | [**x402-guard**](https://github.com/prasanthkuna/x402-guard) | Pre-sign policy for x402 payments: caps, replay protection, rolling budgets, receipts |
-| [**railguard-protocol**](https://github.com/prasanthkuna/railguard-protocol) | Railguard core layer: Go authority engine, OPA policy, Redis reservations, SignGate, Foundry contracts |
+| [**railguard-protocol**](https://github.com/prasanthkuna/railguard-protocol) | Railguard core layer: authority engine, OPA policy, Redis reservations, SignGate, Foundry contracts |
 | [**stellar-payment-assurance-kit**](https://github.com/prasanthkuna/stellar-payment-assurance-kit) | Payment reliability and reconciliation for Stellar business payouts |
 | [**dispute-defense-engine**](https://github.com/prasanthkuna/dispute-defense-engine) | Payment dispute operations: deterministic policy, human approval, idempotent ingestion, audit logs |
 
@@ -56,14 +56,13 @@ I build the part of software that moves money, and make it stay correct when ret
 - Concurrency control and budget reservation under races
 - Clear authority boundaries around AI-driven workflows
 
-11+ years building production backends in .NET, Python, Node.js and AWS.
+11+ years building production backends in TypeScript/Node.js, .NET/C#, Python and PostgreSQL, deployed on AWS and Azure.
 
 ## Stack
 
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![.NET](https://img.shields.io/badge/.NET%208-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
